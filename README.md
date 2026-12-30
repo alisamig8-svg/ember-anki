@@ -4,6 +4,8 @@
 
 <img src="media/loop.webp" alt="Cards moving between the galaxy, planet, tree and Jarvis shapes" width="100%">
 
+[Watch the 20-second video](https://github.com/alisamig8-svg/ember-anki/blob/main/media/launch.mp4)
+
 E.M.B.E.R stands for **Exam Mastery By Everyday Review**. It replaces Anki's home screen with one page that shows what's due, what you keep missing and how long is left until your exam. It was made for USMLE Step studying with AnKing, and works with any decks.
 
 ### The universe
